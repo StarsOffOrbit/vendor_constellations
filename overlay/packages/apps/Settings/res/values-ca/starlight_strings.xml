@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Starlight version -->
+    <string name="starlight_version">Versió de Starlight</string>
+
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">Barra de lluminositat</string>
     <string name="status_bar_brightness_slider_summary">Ajusta la lluminositat des de la configuració ràpida</string>

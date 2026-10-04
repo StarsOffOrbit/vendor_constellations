@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Starlight version -->
+    <string name="starlight_version">Версия на Starlight</string>
+
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">Плъзгач за яркост</string>
     <string name="status_bar_brightness_slider_summary">Настройка на яркост от бързи настройки</string>

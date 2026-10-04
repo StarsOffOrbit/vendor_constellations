@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Starlight version -->
+    <string name="starlight_version">Starlight sürümü</string>
+
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">Parlaklık kaydırıcı</string>
     <string name="status_bar_brightness_slider_summary">Hızlı ayarlardan parlaklığı ayarlayın</string>

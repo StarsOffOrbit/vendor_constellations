@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Starlight version -->
+    <string name="starlight_version">เวอร์ชันของ Starlight</string>
+
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">แถบเลื่อนความสว่าง</string>
     <string name="status_bar_brightness_slider_summary">ปรับความสว่างจากการตั้งค่าด่วน</string>

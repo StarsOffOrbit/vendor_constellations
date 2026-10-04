@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Starlight version -->
+    <string name="starlight_version">‏גרסת Starlight</string>
+
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">מחוון בהירות</string>
     <string name="status_bar_brightness_slider_summary">כוונון בהירות דרך ההגדרות המהירות</string>
