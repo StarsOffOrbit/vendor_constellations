@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Helderheidskuifknop</string>
+    <string name="status_bar_brightness_slider_summary">Verstel die helderheid van vinnige instellings</string>
+</resources>

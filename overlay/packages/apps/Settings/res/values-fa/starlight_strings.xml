@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">نوار روشنایی</string>
+    <string name="status_bar_brightness_slider_summary">تنظیم روشنایی از طریق تنظیمات سریع</string>
+    <string name="status_bar_brightness_slider_show_never">نمایش نده</string>
+    <string name="status_bar_brightness_slider_show_expanded">وقتی بزرگ شد نمایش دهید</string>
+    <string name="status_bar_brightness_slider_show_always">همیشه نمایش بده</string>
+    <string name="status_bar_brightness_slider_position_title">موقعیت کشویی روشنایی</string>
+    <string name="status_bar_brightness_slider_position_top">بالا</string>
+    <string name="status_bar_brightness_slider_position_bottom">پایین</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Fényerő csúszka</string>
+    <string name="status_bar_brightness_slider_summary">Fényerő állítása a Gyors Beállításokról</string>
+    <string name="status_bar_brightness_slider_show_never">Sose jelenítse meg</string>
+    <string name="status_bar_brightness_slider_show_expanded">Kiterjesztéskor jelenítse meg</string>
+    <string name="status_bar_brightness_slider_show_always">Mindig jelenítse meg</string>
+    <string name="status_bar_brightness_slider_position_title">A Fényerőcsúszka pozíciója</string>
+    <string name="status_bar_brightness_slider_position_top">Felül</string>
+    <string name="status_bar_brightness_slider_position_bottom">Alul</string>
+</resources>

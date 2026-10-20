@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Helligkeitsregler</string>
+    <string name="status_bar_brightness_slider_summary">Helligkeit in den Schnelleinstellungen anpassen</string>
+    <string name="status_bar_brightness_slider_show_never">Niemals anzeigen</string>
+    <string name="status_bar_brightness_slider_show_expanded">Anzeigen wenn erweitert</string>
+    <string name="status_bar_brightness_slider_show_always">Immer anzeigen</string>
+    <string name="status_bar_brightness_slider_position_title">Position des Helligkeitsreglers</string>
+    <string name="status_bar_brightness_slider_position_top">Oben</string>
+    <string name="status_bar_brightness_slider_position_bottom">Unten</string>
+</resources>

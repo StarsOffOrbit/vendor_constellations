@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Posuvník jasu</string>
+    <string name="status_bar_brightness_slider_summary">Upravte jas z rychlého nastavení</string>
+    <string name="status_bar_brightness_slider_show_never">Nikdy nezobrazovat</string>
+    <string name="status_bar_brightness_slider_show_expanded">Zobrazit po rozbalení</string>
+    <string name="status_bar_brightness_slider_show_always">Zobrazovat vždy</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Schuifregelaar helderheid</string>
+    <string name="status_bar_brightness_slider_summary">Helderheid aanpassen vanuit snelle instellingen</string>
+    <string name="status_bar_brightness_slider_show_never">Nooit weergeven</string>
+    <string name="status_bar_brightness_slider_show_expanded">Toon wanneer uitgevouwen</string>
+    <string name="status_bar_brightness_slider_show_always">Altijd weergeven</string>
+</resources>

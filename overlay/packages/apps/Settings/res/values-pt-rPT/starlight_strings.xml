@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Project Starlight
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Controlo deslizante de luminosidade</string>
+    <string name="status_bar_brightness_slider_summary">Ajustar a luminosidade nas definições rápidas</string>
+    <string name="status_bar_brightness_slider_show_never">Nunca mostrar</string>
+    <string name="status_bar_brightness_slider_show_expanded">Mostrar quando expandida</string>
+    <string name="status_bar_brightness_slider_show_always">Mostrar sempre</string>
+    <string name="status_bar_brightness_slider_position_title">Posição do controlo deslizante do brilho</string>
+    <string name="status_bar_brightness_slider_position_top">Em cima</string>
+    <string name="status_bar_brightness_slider_position_bottom">Em baixo</string>
+</resources>
